@@ -1,14 +1,13 @@
 # Probing Paired-Pulse Interactions in Human Hand Motor Circuits Using Multi-Locus TMS
 
 Interactions between cortical motor regions contribute to the modulation of corticospinal output. This project investigates cortico-cortical interactions in human hand motor circuits using multi-locus transcranial magnetic stimulation (mTMS), allowing independent stimulation of multiple cortical targets.
-The experimental paradigm uses paired-pulse TMS to investigate how conditioning stimulation of the dorsal premotor cortex (PMd) or primary somatosensory cortex (S1) modulates corticospinal responses elicited by test stimulation of the primary motor cortex (M1-HAND). Corresponding M1–M1 control conditions are used to distinguish cortico-cortical interactions from effects related to stimulation of M1 itself.
-
-The repository contains the analysis code for processing and quantifying paired-pulse motor-evoked potentials (MEPs), evaluating conditioning effects across interstimulus intervals (ISIs), and investigating the relationship between stimulation parameters, residual electric-field strength, and corticospinal responses.
 
 The project comprises two experiments:
 
-- **Experiment 1 (PMd–M1):** Investigation of cortico-cortical interactions between the dorsal premotor cortex and primary motor cortex.
-- **Experiment 2 (S1–M1):** Investigation of cortico-cortical interactions between the primary somatosensory cortex and primary motor cortex.
+- **Experiment 1 (PMd–M1):** Investigation of cortico-cortical interactions between the dorsal premotor cortex (PMd) and primary motor cortex (M1).
+- **Experiment 2 (S1–M1):** Investigation of cortico-cortical interactions between the primary somatosensory cortex (S1) and primary motor cortex (M1).
+
+The repository contains the analysis code for processing and quantifying paired-pulse motor-evoked potentials (MEPs), evaluating conditioning effects across interstimulus intervals (ISIs), and investigating the relationship between stimulation parameters, residual electric-field strength, and corticospinal responses.
 
 The analyses accompany the manuscript:
 
